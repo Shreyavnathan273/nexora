@@ -1,0 +1,79 @@
+/* Dark Black + Dark Blue Theme */
+:root {
+  --black-dark: #0b0f14;
+  --nav-blue: #0d1b3a;
+  --blue-glow: #1e3fa3;
+  --text-light: #dbe3ff;
+  --white: #ffffff;
+}
+
+body {
+  margin: 0;
+  background: var(--black-dark);
+  font-family: "Poppins", sans-serif;
+}
+
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 34px;
+  background: linear-gradient(145deg, var(--black-dark), var(--nav-blue));
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5);
+}
+
+.nav-logo {
+  color: var(--white);
+  font-size: 1.4rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 28px;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links a {
+  color: var(--text-light);
+  text-decoration: none;
+  font-size: 0.95rem;
+  transition: 0.25s ease;
+}
+
+.nav-links a:hover {
+  color: var(--white);
+}
+
+.nav-links .active {
+  color: var(--white);
+  border-bottom: 2px solid var(--blue-glow);
+  padding-bottom: 4px;
+}
+
+.nav-btn {
+  background: var(--blue-glow);
+  color: var(--white);
+  border: none;
+  padding: 8px 16px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: 0.25s ease;
+}
+
+.nav-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 0 10px rgba(30, 63, 163, 0.7);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .nav-links {
+    display: none;
+  }
+}
